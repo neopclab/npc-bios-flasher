@@ -1,0 +1,33 @@
+# Local Python and build products
+/.runtime/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/build/
+/dist/
+*.spec
+*.exe
+*.dll
+*.sys
+
+# Private engines, firmware and session data
+/.local-engines/
+/bin/
+/NeoPC-data/
+*.rom
+*.bin
+*.log
+*.local.md
+
+# Local credentials
+.env
+.env.*
+.ssh/
+*.key
+*.pem
+*.pfx
+*.p12
+*.ppk
+id_ed25519
+id_rsa
